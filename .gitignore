@@ -1,0 +1,5 @@
+target/
+*.class
+logs/
+allure-results/
+test-output/
